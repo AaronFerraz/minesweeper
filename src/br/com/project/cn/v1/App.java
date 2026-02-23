@@ -1,0 +1,13 @@
+package br.com.project.cn.v1;
+
+import br.com.project.cn.v1.modelo.Tabuleiro;
+import br.com.project.cn.v1.modelo.TabuleiroConsole;
+
+//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
+// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+public class App {
+    public static void main(String[] args) {
+        Tabuleiro tabuleiro = new Tabuleiro(6, 6, 6);
+        new TabuleiroConsole(tabuleiro);
+    }
+}
